@@ -18,7 +18,7 @@
       ],
       [
         "ai",
-        "개발 과정은 스레드에 짧게, 자세한 기록은 블로그에 남기는 방식을 추천했어. 비개발자인 호떡이가 AI와 함께 앱을 만들어가는 과정 자체가 콘텐츠가 될 것 같아."
+        "개발 과정은 스레드에 짧게, 자세한 기록은 블로그에 남기는 방식을 추천했어. AI 메이커 호떡이가 AI와 함께 앱을 만들어가는 과정 자체가 콘텐츠가 될 것 같아."
       ],
       [
         "user",
@@ -83,7 +83,7 @@
       "resolved",
       "remaining"
     ],
-    "english_summary": "ANMUDOT is a development journal by a non-developer working with AI. We chose GitHub Pages for a lightweight personal blog, Threads for short updates, and YouTube for finished results. Each article starts with the outcome, reconstructs the actual discussion in chat bubbles with relevant images, and separates completed work from open questions. The daily publishing schedule is set for 10 p.m. Korea Standard Time; reliable automatic publication still needs to be verified. Lemona manages the blog, while Muse and Hotteok handle Threads."
+    "english_summary": "ANMUDOT is a development journal by an AI maker working with AI. We chose GitHub Pages for a lightweight personal blog, Threads for short updates, and YouTube for finished results. Each article starts with the outcome, reconstructs the actual discussion in chat bubbles with relevant images, and separates completed work from open questions. The daily publishing schedule is set for 10 p.m. Korea Standard Time; reliable automatic publication still needs to be verified. Lemona manages the blog, while Muse and Hotteok handle Threads."
   },
   {
     "n": "02",
