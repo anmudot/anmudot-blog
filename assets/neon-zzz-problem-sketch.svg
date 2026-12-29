@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="고양이 앞발 위 사각형 경계 설명용 연필 스케치">
+<rect width="640" height="330" rx="14" fill="#f9f7ef"/><path d="M0 46H640 M0 92H640 M0 138H640 M0 184H640 M0 230H640 M0 276H640" stroke="#dedbd0" stroke-width="1" opacity=".55"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#504e4a"><text x="28" y="35" font-size="20" font-weight="700">ZZZ 배경의 사각형 모서리</text><text x="28" y="312" font-size="15">설명용 연필 스케치 · 실제 화면 아님</text></g>
+<g stroke="#5e5a54" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="#f7f3e7">
+<path d="M38 259Q275 207 576 259" fill="none"/><path d="M136 216Q100 183 143 149L159 91L212 125Q264 108 309 125L345 90L358 158Q405 184 396 223Z"/>
+<path d="M151 149L165 110L194 134 M321 135L341 111L349 151" fill="none" stroke-width="2"/>
+<path d="M198 175Q214 190 232 174 M277 174Q291 190 306 174 M239 197L251 205L263 197 M251 205Q244 219 231 214 M251 205Q260 219 273 214" fill="none"/>
+<path d="M172 217Q183 196 210 199Q239 205 236 233Q205 258 176 244Z M337 215Q348 192 375 199Q402 205 399 232Q372 256 340 244Z"/>
+<path d="M195 229L193 240 M218 229L216 239 M356 228L354 240 M378 228L376 240" fill="none" stroke-width="1.8"/>
+<path d="M129 218Q95 211 83 238Q60 248 38 239" fill="none" stroke-width="5"/>
+</g><rect x="360" y="65" width="212" height="173" fill="#d7dbd5" fill-opacity=".67" stroke="#8b6b5d" stroke-width="3" stroke-dasharray="7 5"/>
+<g fill="#6c665d" font-family="Malgun Gothic, sans-serif" font-size="29" font-style="italic" font-weight="700"><text x="403" y="160">z</text><text x="446" y="126" font-size="37">z</text><text x="494" y="94" font-size="44">Z</text></g>
+<g stroke="#996052" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M482 272Q429 271 372 239 M372 239L388 240 M372 239L380 255"/><circle cx="361" cy="237" r="14"/></g>
+<text x="486" y="277" fill="#996052" font-family="Malgun Gothic, sans-serif" font-size="17" font-weight="700">겹친 모서리</text></svg>

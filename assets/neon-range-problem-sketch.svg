@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-label="남은 주행거리 추정치 변화 설명용 연필 스케치">
+<rect width="640" height="330" rx="14" fill="#f9f7ef"/><path d="M0 46H640 M0 92H640 M0 138H640 M0 184H640 M0 230H640 M0 276H640" stroke="#dedbd0" stroke-width="1" opacity=".55"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#504e4a"><text x="28" y="35" font-size="20" font-weight="700">RANGE 추정치가 갑자기 변함</text><text x="28" y="312" font-size="15">설명용 연필 스케치 · 실제 화면 아님</text></g>
+<g stroke="#625e56" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M45 250L48 67M46 250L594 251"/><path d="M42 247L50 250L44 255" opacity=".55"/>
+<path d="M102 201L319 88L537 214" stroke="#554c43" stroke-width="4"/><path d="M100 204L318 91L539 217" stroke="#b0a18e" stroke-width="1.8"/>
+<path d="M105 240V208 M320 240V95 M535 240V221" stroke-dasharray="5 6" opacity=".45"/>
+<circle cx="102" cy="201" r="6" fill="#f9f7ef"/><circle cx="319" cy="88" r="6" fill="#f9f7ef"/><circle cx="537" cy="214" r="6" fill="#f9f7ef"/>
+<path d="M409 55Q384 43 335 77M335 77L349 75M335 77L340 64" stroke="#996052"/>
+</g><g fill="#4c4941" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="700" text-anchor="middle"><text x="102" y="183">349km</text><text x="319" y="71">380km</text><text x="537" y="194">347km</text><text x="485" y="57" fill="#996052" font-size="18">급격한 변화</text></g>
+<g font-family="Malgun Gothic, sans-serif" font-size="15" fill="#6e6a60" text-anchor="middle"><text x="102" y="274">첫 관측</text><text x="319" y="274">다음 관측</text><text x="537" y="274">다음 관측</text></g></svg>
