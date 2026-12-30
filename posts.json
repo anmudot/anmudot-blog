@@ -259,5 +259,79 @@
       "remaining"
     ],
     "end": "레모냥의 정면·측면·후면 캐릭터를 다듬어 16방향 회전 이미지를 만들고, 윈도우에서 마우스를 따라가는 v4 시제품을 실행했다. 13개 이동 테스트를 통과했으며 실제 걷는 동작과 멈추면 앉는 동작, 발바닥 모양은 다음 단계에서 다듬는다."
+  },
+  {
+    "n": 4,
+    "id": "2026-12-30-04",
+    "title": "레모냥: 스트레이트 펀치에서 내려치는 냥펀치로",
+    "tag": "레모냥",
+    "description": "커서를 따라가다 앞발로 톡톡. v6의 수평 펀치를 v7의 위에서 아래로 내려치는 모션으로 다듬은 기록.",
+    "image": "assets/lemoncat-v7-swat-steps.png",
+    "caption": "v7 머리 위에서 아래로 내리치는 동작 6단계 (제작 미리보기)",
+    "conclusion": "레모냥 커서 v7에 앞발을 머리 위로 들어 올렸다가 아래로 내리치는 모션을 추가했다. 가까워진 커서를 두 번 톡톡 내리친 다음 앉고, 커서가 움직이면 추적을 재개한다. 빌드와 합성 테스트는 통과했지만 사용자의 추가 피드백에서 팔이 너무 길어 고무처럼 보인다는 점이 확인됐다. 실제 고양이처럼 짧은 앞발 동작이 다음 목표다.",
+    "chat": [
+      [
+        "user",
+        "마우스를 따라다닐 때 커서에 냥펀치를 하는 모션으로 만들고 싶어."
+      ],
+      [
+        "ai",
+        "먼저 커서에 충분히 가까워지면 앞발을 두 번 뻗고 앉도록 v6를 만들었어. 커서가 움직이면 다시 따라가게 했지.",
+        "assets/lemoncat-v6-punch.gif",
+        "수정 전 v6 실제 제작 미리보기: 앞발을 앞으로 뻗는 수평 동작"
+      ],
+      [
+        "user",
+        "냥펀치는 머리 위에서 아래로 내리면서 때리잖아. 지금은 스트레이트 펀치야."
+      ],
+      [
+        "ai",
+        "맞아. 앞발을 머리보다 높게 올렸다가 짧게 멈춘 뒤 커서 방향으로 아래로 내리치는 궤적으로 수정했어. 이번 버전은 좌우 총 32프레임이야.",
+        "assets/lemoncat-v7-swat.gif",
+        "수정 후 v7 실제 제작 미리보기: 위로 들어 올려 아래로 내리치기"
+      ],
+      [
+        "ai",
+        "모션을 단계별로 보면 준비, 앞발 올리기, 정점, 내려치기, 회수, 앉기 순서야. 실제 클릭은 발생시키지 않아.",
+        "assets/lemoncat-v7-swat-steps.png",
+        "v7 제작 동작표: 실제 화면 녹화가 아닌 모션 프레임"
+      ],
+      [
+        "user",
+        "이 작업 내용을 다른 AI 도구와도 공유해서 이어가고 싶어."
+      ],
+      [
+        "ai",
+        "최신 버전과 다음 검증 사항을 협업 기록에 정리했어. 기존 버전은 그대로 보존했고 실제 화면에서 자연스럽게 보이는지 확인하는 단계가 남았어."
+      ],
+      [
+        "user",
+        "지금 냥펀치는 팔이 너무 늘어나는 것처럼 보여."
+      ],
+      [
+        "ai",
+        "앞발 길이를 몸의 비례에 맞게 유지하고, 몸과 관절의 회전으로 짧고 빠르게 내려치는 쪽으로 개선하자. 참고 동작 분석을 시작했어."
+      ]
+    ],
+    "resolved": [
+      "수평으로 뻗던 v6 냥펀치를 높이 들어 내려치는 v7 모션으로 수정.",
+      "커서에 접근하면 두 번 펀치 후 앉고 이동 시 추적 재개.",
+      "좌우 방향 32프레임, 이동 13개·상태 및 경계 105개 시험과 모션 프레임 검증 통과.",
+      "Windows 빌드 성공. 기존 v6는 보존하고 실제 마우스 클릭을 보내지 않도록 구성."
+    ],
+    "remaining": [
+      "팔 길이를 실제 고양이 몸 비례에 맞춰 유지하고 짧고 빠른 앞발 스냅으로 개선.",
+      "실제 바탕화면에서 커서 접근·이동·펀치의 자연스러움을 확인.",
+      "커서의 다양한 이동 속도와 화면 가장자리에서 타격 위치가 어색하지 않은지 검증.",
+      "발과 몸통의 연결, 타격 타이밍을 실제 사용 의견에 따라 다듬기."
+    ],
+    "english_summary": "Lemonyang is a lemon-coloured Windows cursor companion. The first punch prototype (v6) extended a paw straight forward, which looked like a boxing jab rather than a cat swat. Based on the AI maker's feedback, v7 raises a paw above the head, briefly pauses, then swings it downward toward the cursor. After two swats it sits; if the cursor moves, it resumes following. The update has 32 directional animation frames. Thirteen synthetic movement tests and 105 state and boundary checks passed, and the Windows build succeeded. The GIFs show the actual generated animation, not a recording of the live desktop. Real-world motion and alignment still need testing. A subsequent review identified another visual issue: the arm stretches too far and looks rubber-like. The next iteration will keep the paw proportional and use joint motion and body movement.",
+    "structure": [
+      "conclusion",
+      "process",
+      "resolved",
+      "remaining"
+    ],
+    "end": "레모냥 커서 v7에 앞발을 머리 위로 들어 올렸다가 아래로 내리치는 모션을 추가했다. 가까워진 커서를 두 번 톡톡 내리친 다음 앉고, 커서가 움직이면 추적을 재개한다. 빌드와 합성 테스트는 통과했지만 사용자의 추가 피드백에서 팔이 너무 길어 고무처럼 보인다는 점이 확인됐다. 실제 고양이처럼 짧은 앞발 동작이 다음 목표다."
   }
 ]
